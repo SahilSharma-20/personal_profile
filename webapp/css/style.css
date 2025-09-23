@@ -1,0 +1,35 @@
+/* Enter your custom styles here */
+.sapUiSmallMarginTop {
+  margin-top: 1rem;
+}
+.sapUiSmallMarginBottom {
+  margin-bottom: 1rem;
+}
+.formRow {
+  margin-bottom: 1rem; /* space between rows */
+  align-items: center; /* align label and text vertically */
+}
+
+/* Adjust PDF button to align with header */
+.bigPdfBtn {
+  height: 40px !important; /* same as header height */
+  min-height: 40px !important;
+  width: 40px !important;  /* square button */
+  padding: 0 !important;   /* remove inner padding */
+}
+
+.bigPdfBtn .sapMBtnInner {
+  height: 100% !important; /* fill the button */
+  min-height: 100% !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;     /* center icon vertically */
+}
+
+.bigPdfBtn .sapUiIcon {
+  font-size: 1.5rem !important; /* make PDF icon visible but not huge */
+}
+
+.pdfButtonContainer {
+  padding-right: 20px;
+}
