@@ -5,6 +5,9 @@
 | ------------- |
 [Personal Profile Report_wp.pdf](https://github.com/user-attachments/files/22492001/Personal.Profile.Report_wp.pdf)
 
+<img width="1362" height="603" alt="image" src="https://github.com/user-attachments/assets/aa1c8b05-0173-4f54-953f-9a09ecd4b0b1" />
+
+
 |**Generation Date and Time**<br>Tue Sep 23 2025 06:26:50 GMT+0000 (Coordinated Universal Time)|
 |**App Generator**<br>SAP Fiori Application Generator|
 |**App Generator Version**<br>1.18.7|
