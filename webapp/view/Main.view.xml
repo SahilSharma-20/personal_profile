@@ -305,7 +305,7 @@
       </VBox>
 
       <!-- Disclosure Note -->
-      <VBox
+  <VBox
   class="sapUiSmallMarginTop sapUiTinyMarginBottom customDisclosureCenter"
   alignItems="Center">
   <Text

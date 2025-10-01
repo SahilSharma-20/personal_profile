@@ -1,42 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Personal Profile Report</title>
   <style>
-      html, body, body > div, #container, #container-uiarea {
-          height: 100%;
-      }
+    html, body, body > div, #container, #container-uiarea {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
   </style>
+
+  <!-- Load SAPUI5 from CDN -->
   <script
-      id="sap-ui-bootstrap"
-      src="resources/sap-ui-core.js"
-      data-sap-ui-theme="sap_horizon"
-      data-sap-ui-resource-roots='{
-          "prf.rp.profilereport": "./"
-      }'
-      data-sap-ui-on-init="module:sap/ui/core/ComponentSupport"
-      data-sap-ui-compat-version="edge"
-      data-sap-ui-async="true"
-      data-sap-ui-frame-options="trusted"
+    id="sap-ui-bootstrap"
+    src="https://sapui5.hana.ondemand.com/resources/sap-ui-core.js"
+    data-sap-ui-theme="sap_horizon"
+    data-sap-ui-libs="sap.m"
+    data-sap-ui-async="true"
+    data-sap-ui-compat-version="edge"
+    data-sap-ui-on-init="module:sap/ui/core/ComponentSupport"
+    data-sap-ui-resourceroots='{
+      "prf.rp.profilereport": "./"
+    }'
   ></script>
 
   <!-- jsPDF + autoTable -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
 
 </head>
 <body class="sapUiBody sapUiSizeCompact" id="content">
   <div
-      data-sap-ui-component
-      data-name="prf.rp.profilereport"
-      data-id="container"
-      data-settings='{"id" : "prf.rp.profilereport"}'
-      data-handle-validation="true"
+    data-sap-ui-component
+    data-name="prf.rp.profilereport"
+    data-id="container"
+    data-settings='{"id" : "prf.rp.profilereport"}'
+    data-handle-validation="true"
   ></div>
 </body>
 </html>
