@@ -1,0 +1,2 @@
+sap.ui.define(["sap/ui/core/mvc/Controller"],function(n){"use strict";return n.extend("prf.rp.profilereport.controller.Main",{onDownloadPDF:function(){window.print()}})});
+//# sourceMappingURL=Main.controller.js.map

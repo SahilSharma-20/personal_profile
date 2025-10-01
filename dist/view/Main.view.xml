@@ -1,0 +1,320 @@
+<mvc:View
+  controllerName="prf.rp.profilereport.controller.Main"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout"
+  xmlns:core="sap.ui.core"
+  xmlns:form="sap.ui.layout.form">
+
+  <Page id="page" title="Personal Profile Report">
+  <HBox alignItems="Center" justifyContent="SpaceBetween" width="100%" height="50px">
+
+  <HBox width="33%"></HBox>
+
+  <HBox width="33%" justifyContent="Center" alignItems="Center">
+    <Image src="images/nmdc_logo.png" alt="NMDC Logo" height="50px" width="auto" />
+  </HBox>
+
+  <HBox width="33%" justifyContent="End" alignItems="Center">
+    <HBox width="auto" class="pdfButtonContainer">
+      <Button id="btnPDF"
+              class="bigPdfBtn"
+              icon="sap-icon://pdf-attachment"
+              tooltip="Download PDF"
+              press=".onDownloadPDF"/>
+    </HBox>
+  </HBox>
+</HBox>
+
+
+    <ScrollContainer height="100%" vertical="true">
+
+      <!-- Section: Personal Particulars -->
+      <form:SimpleForm
+        title="Personal Particulars"
+        layout="ResponsiveGridLayout"
+        labelSpanL="0"
+        labelSpanM="0"
+        columnsL="1"
+        columnsM="1"
+        editable="false">
+
+        <layout:Grid defaultSpan="L6 M6 S12" hSpacing="2" vSpacing="2">
+
+          <!-- LEFT COLUMN -->
+          <VBox>
+            <HBox class="formRow"><Label text="Name:" width="10rem"/><Text id="txtName" text="Arunal Raja" /></HBox>
+            <HBox class="formRow"><Label text="SAP ID:" width="10rem"/><Text id="txtSapId" text="S201234" /></HBox>
+            <HBox class="formRow"><Label text="Designation:" width="10rem"/><Text id="txtDesignation" text="Sr. Consultant" /></HBox>
+            <HBox class="formRow"><Label text="Date of Joining NMDC:" width="10rem"/><Text id="txtDoj" text="23-June-2022" /></HBox>
+            <HBox class="formRow"><Label text="Total Service in NMDC:" width="10rem"/><Text id="txtService" text="3 Years" /></HBox>
+            <HBox class="formRow"><Label text="Present Grade:" width="10rem"/><Text id="txtGrade" text="L3" /></HBox>
+            <HBox class="formRow"><Label text="Date of Present Grade:" width="10rem"/><Text id="txtGradeDate" text="22-Jan-2025" /></HBox>
+            <HBox class="formRow"><Label text="Father's Name:" width="10rem"/><Text id="txtFather" text="V. Raja" /></HBox>
+            <HBox class="formRow"><Label text="Residence Address:" width="10rem"/><Text id="txtAddress" text="" /></HBox>
+            <HBox class="formRow"><Label text="(a) Present:" width="10rem"/><Text id="txtAddressPresent" text="Street 239, Hyderabad, 900213, Telangana" /></HBox>
+            <HBox class="formRow"><Label text="(b) Permanent:" width="10rem"/><Text id="txtAddressPermanent" text="Phase 1- Mayur Vihar, 110023 Delhi" /></HBox>
+            <HBox class="formRow"><Label text="Aadhar No.:" width="10rem"/><Text id="txtAadhar" text="123409872345" /></HBox>
+          </VBox>
+
+          <!-- RIGHT COLUMN -->
+          <VBox>
+            <HBox class="formRow"><Label text="Date of Birth:" width="10rem"/><Text id="txtDob" text="09-Oct-1995" /></HBox>
+            <HBox class="formRow"><Label text="Age:" width="10rem"/><Text id="txtAge" text="30 Years" /></HBox>
+            <HBox class="formRow"><Label text="Date of Retirement:" width="10rem"/><Text id="txtDor" text="09-Oct-2055" /></HBox>
+            <HBox class="formRow"><Label text="Place of Posting:" width="10rem"/><Text id="txtPosting" text="Hyderabad" /></HBox>
+            <HBox class="formRow"><Label text="Posting wef:" width="10rem"/><Text id="txtPostingWef" text="NA" /></HBox>
+            <HBox class="formRow"><Label text="Department:" width="10rem"/><Text id="txtDept" text="SAP" /></HBox>
+            <HBox class="formRow"><Label text="Employee Group:" width="10rem"/><Text id="txtGroup" text="G2" /></HBox>
+            <HBox class="formRow"><Label text="Category(SC/ST/OBC/GEN):" width="11rem"/><Text id="txtCategory" text="GEN" /></HBox>
+            <HBox class="formRow"><Label text="PWD Status:" width="10rem"/><Text id="txtPwd" text="NA" /></HBox>
+            <HBox class="formRow"><Label text="Marital Status:" width="10rem"/><Text id="txtMarital" text="Married" /></HBox>
+            <HBox class="formRow"><Label text="Identification Marks:" width="10rem"/><Text id="txtMarks" text="Black Mole In Right Neck" /></HBox>
+          </VBox>
+
+        </layout:Grid>
+      </form:SimpleForm>
+
+      <!-- Education Section -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Education / Qualifications Details" level="H2" />
+        <Table id="tblEducation" inset="false">
+          <columns>
+            <Column><Text text="Education Level" /></Column>
+            <Column><Text text="Degree Awarded" /></Column>
+            <Column><Text text="Subject/Specialization" /></Column>
+            <Column><Text text="Year of Passing" /></Column>
+            <Column><Text text="Duration" /></Column>
+            <Column><Text text="Type of Study" /></Column>
+            <Column><Text text="Institute/University" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="Postgraduate" />
+                <Text text="M.Tech" />
+                <Text text="Computer Science" />
+                <Text text="2018" />
+                <Text text="2 Years" />
+                <Text text="Full Time" />
+                <Text text="IIT Hyderabad" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Govt./PSU Experience -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Govt./PSU Experience before Joining NMDC" level="H2" />
+        <Table id="tblGovtExp" inset="false">
+          <columns>
+            <Column><Text text="From" /></Column>
+            <Column><Text text="To" /></Column>
+            <Column><Text text="Govt. Department/Undertaking" /></Column>
+            <Column><Text text="Post Held" /></Column>
+            <Column><Text text="Scale of Pay" /></Column>
+            <Column><Text text="Total Years" /></Column>
+            <Column><Text text="Green Field Service" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="2019" />
+                <Text text="2022" />
+                <Text text="BHEL" />
+                <Text text="System Analyst" />
+                <Text text="₹60,000-1,80,000" />
+                <Text text="3" />
+                <Text text="Yes" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Experience in NMDC - Grade -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Experience in NMDC Ltd - Grade Details" level="H2" />
+        <Table id="tblNmdcGrade" inset="false">
+          <columns>
+            <Column><Text text="From" /></Column>
+            <Column><Text text="To" /></Column>
+            <Column><Text text="Grade" /></Column>
+            <Column><Text text="Designation" /></Column>
+            <Column><Text text="Pay Scale" /></Column>
+            <Column><Text text="Basic Pay" /></Column>
+            <Column><Text text="Entry Mode" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="2022" />
+                <Text text="2025" />
+                <Text text="L3" />
+                <Text text="Sr. Consultant" />
+                <Text text="₹70,000-2,00,000" />
+                <Text text="₹95,000" />
+                <Text text="Direct" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Experience in NMDC - Location -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Experience in NMDC - Location Details" level="H2" />
+        <Table id="tblNmdcLocation" inset="false">
+          <columns>
+            <Column><Text text="From" /></Column>
+            <Column><Text text="To" /></Column>
+            <Column><Text text="Location" /></Column>
+            <Column><Text text="Total Years" /></Column>
+            <Column><Text text="Entry Mode" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="2022" />
+                <Text text="Present" />
+                <Text text="Hyderabad" />
+                <Text text="3" />
+                <Text text="Transfer" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Family Members -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Family Members / Dependents" level="H2" />
+        <Table id="tblFamily" inset="false">
+          <columns>
+            <Column><Text text="Name" /></Column>
+            <Column><Text text="Relationship" /></Column>
+            <Column><Text text="DOB" /></Column>
+            <Column><Text text="Age" /></Column>
+            <Column><Text text="Dependent for Medical" /></Column>
+            <Column><Text text="Employment Status" /></Column>
+            <Column><Text text="Aadhar Number" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="S. Priya" />
+                <Text text="Wife" />
+                <Text text="02-Feb-1997" />
+                <Text text="28" />
+                <Text text="Yes" />
+                <Text text="Homemaker" />
+                <Text text="987654321012" />
+              </cells>
+            </ColumnListItem>
+            <ColumnListItem>
+              <cells>
+                <Text text="A. Rohan" />
+                <Text text="Son" />
+                <Text text="15-Mar-2020" />
+                <Text text="5" />
+                <Text text="Yes" />
+                <Text text="NA" />
+                <Text text="NA" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Family Retention -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Details of Family Retention" level="H2" />
+        <Table id="tblFamilyRetention" inset="false">
+          <columns>
+            <Column><Text text="From" /></Column>
+            <Column><Text text="To" /></Column>
+            <Column><Text text="Place of Retention" /></Column>
+            <Column><Text text="HRA Category" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="01-Jan-2023" />
+                <Text text="Present" />
+                <Text text="Hyderabad" />
+                <Text text="A1" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Nominations -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Nominations Details" level="H2" />
+        <Table id="tblNominations" inset="false">
+          <columns>
+            <Column><Text text="Scheme" /></Column>
+            <Column><Text text="Nominee Name" /></Column>
+            <Column><Text text="Relation" /></Column>
+            <Column><Text text="% of Share" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="Provident Fund" />
+                <Text text="S. Priya" />
+                <Text text="Wife" />
+                <Text text="100%" />
+              </cells>
+            </ColumnListItem>
+            <ColumnListItem>
+              <cells>
+                <Text text="Gratuity" />
+                <Text text="A. Rohan" />
+                <Text text="Son" />
+                <Text text="100%" />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Punishment Details -->
+      <VBox class="sapUiSmallMarginTop">
+        <Title text="Punishment Details" level="H2" />
+        <Table id="tblPunishment" inset="false">
+          <columns>
+            <Column><Text text="From" /></Column>
+            <Column><Text text="To" /></Column>
+            <Column><Text text="Office Order No. &amp; Date" /></Column>
+            <Column><Text text="Details of Punishment" /></Column>
+          </columns>
+          <items>
+            <ColumnListItem>
+              <cells>
+                <Text text="--" />
+                <Text text="--" />
+                <Text text="--" />
+                <Text text="No disciplinary actions on record." />
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table>
+      </VBox>
+
+      <!-- Disclosure Note -->
+  <VBox
+  class="sapUiSmallMarginTop sapUiTinyMarginBottom customDisclosureCenter"
+  alignItems="Center">
+  <Text
+    id="txtDisclosure"
+    text="Disclosure: In case of any discrepancy in the above report, please contact local HR dept. for correction along with necessary and relevant documents."
+    wrapping="true" />
+</VBox>
+
+
+    </ScrollContainer>
+  </Page>
+</mvc:View>
